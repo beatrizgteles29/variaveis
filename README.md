@@ -102,8 +102,3 @@ Este projeto foi criado com finalidade **didática**, para ajudar no aprendizado
 
 ---
 
-## 📖 Licença
-
-Este projeto é livre para uso educacional.
-
-```
